@@ -48,3 +48,11 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+## Download APK
+
+You can download the latest Android APK build from our Expo build:
+
+- Expo build: https://expo.dev/accounts/testdevelopment332718/projects/healthappoint-app/builds/99de2955-b1ca-4022-be84-711ec11b89e3
+
+Open the link in a browser to download the APK to your device or computer.
